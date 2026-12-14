@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grade Calculator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Grade Calculator</h1>
+
+    <input type="text" id="name"
+    placeholder="Enter Student Name">
+
+    <h3>Enter Subject Marks</h3>
+
+    <input type="number" id="m1" placeholder="English Marks">
+    <input type="number" id="m2" placeholder="Maths Marks">
+    <input type="number" id="m3" placeholder="Science Marks">
+    <input type="number" id="m4" placeholder="Computer Marks">
+    <input type="number" id="m5" placeholder="Social Studies Marks">
+
+    <button onclick="calculateGrade()">
+        Calculate Result
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
